@@ -1,0 +1,44 @@
+[
+  {
+    "doc_seeds": [
+      301,
+      302
+    ],
+    "family": "qwen3_5_text",
+    "id": "repair-qwen3_5_text",
+    "lengths": [
+      8,
+      6
+    ],
+    "model_seed": 0,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      311,
+      312
+    ],
+    "family": "falcon_h1",
+    "id": "repair-falcon_h1",
+    "lengths": [
+      8,
+      6
+    ],
+    "model_seed": 0,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      321,
+      322
+    ],
+    "family": "nemotron_h",
+    "id": "repair-nemotron_h",
+    "lengths": [
+      8,
+      6
+    ],
+    "model_seed": 0,
+    "vocab_size": 64
+  }
+]

@@ -1,0 +1,235 @@
+{
+  "cases": 12,
+  "criterion": "S6-determinism",
+  "evidence_sha256_identical": true,
+  "evidence_sha256_run1": "f2d212a3681ebd1c9dc292077bba9c350e0c9f466395d919ca69dc8ae35c7ccc",
+  "evidence_sha256_run2": "f2d212a3681ebd1c9dc292077bba9c350e0c9f466395d919ca69dc8ae35c7ccc",
+  "fixtures": {
+    "bytes": 60832,
+    "limit_bytes": 5242880,
+    "within_limit": true
+  },
+  "results_run1": [
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-cache_empty_attention-00",
+      "leak_delta": 0.1732739806175232,
+      "mode": "packed_no_boundary",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "mamba",
+      "id": "mut-cache_empty_hybrid-00",
+      "leak_delta": 0.7099097371101379,
+      "mode": "packed_no_boundary",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "mamba",
+      "id": "mut-state_leak_hybrid-00",
+      "leak_delta": 0.5115125179290771,
+      "mode": "packed_no_boundary",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-continuous_pos_attention-00",
+      "leak_delta": 0.14457368850708008,
+      "mode": "packed_continuous",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-causal_4d_attention-00",
+      "leak_delta": 0.13311117887496948,
+      "mode": "packed_causal_4d",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-cache_reuse_attention-00",
+      "leak_delta": 0.18787822127342224,
+      "mode": "cache_reuse",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "nemotron_h",
+      "id": "mut-right_pad_nemotron-00",
+      "leak_delta": 0.04786946251988411,
+      "mode": "right_pad_cache",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "nemotron_h",
+      "id": "mut-right_pad_nemotron_alt-00",
+      "leak_delta": 0.10972291976213455,
+      "mode": "right_pad_cache",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "ctl-separate-00",
+      "leak_delta": 0.0,
+      "mode": "separate_forward",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mamba2",
+      "id": "ctl-separate-10",
+      "leak_delta": 0.0,
+      "mode": "separate_forward",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "ctl-blockmask-00",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "block_mask",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "phi3",
+      "id": "ctl-blockmask-08",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "block_mask",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    }
+  ],
+  "results_run2": [
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-cache_empty_attention-00",
+      "leak_delta": 0.1732739806175232,
+      "mode": "packed_no_boundary",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "mamba",
+      "id": "mut-cache_empty_hybrid-00",
+      "leak_delta": 0.7099097371101379,
+      "mode": "packed_no_boundary",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "mamba",
+      "id": "mut-state_leak_hybrid-00",
+      "leak_delta": 0.5115125179290771,
+      "mode": "packed_no_boundary",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-continuous_pos_attention-00",
+      "leak_delta": 0.14457368850708008,
+      "mode": "packed_continuous",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-causal_4d_attention-00",
+      "leak_delta": 0.13311117887496948,
+      "mode": "packed_causal_4d",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "mut-cache_reuse_attention-00",
+      "leak_delta": 0.18787822127342224,
+      "mode": "cache_reuse",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "nemotron_h",
+      "id": "mut-right_pad_nemotron-00",
+      "leak_delta": 0.04786946251988411,
+      "mode": "right_pad_cache",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "nemotron_h",
+      "id": "mut-right_pad_nemotron_alt-00",
+      "leak_delta": 0.10972291976213455,
+      "mode": "right_pad_cache",
+      "threshold": 1e-05,
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "ctl-separate-00",
+      "leak_delta": 0.0,
+      "mode": "separate_forward",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mamba2",
+      "id": "ctl-separate-10",
+      "leak_delta": 0.0,
+      "mode": "separate_forward",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "ctl-blockmask-00",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "block_mask",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "phi3",
+      "id": "ctl-blockmask-08",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "block_mask",
+      "threshold": 1e-05,
+      "verdict": "SAFE"
+    }
+  ],
+  "verdict_sha256_identical": true,
+  "verdict_sha256_run1": "6dfb46be847ebec15492329d8fef84bfa9fc391ef2664aeb52595cc752007449",
+  "verdict_sha256_run2": "6dfb46be847ebec15492329d8fef84bfa9fc391ef2664aeb52595cc752007449"
+}

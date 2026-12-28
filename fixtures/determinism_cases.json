@@ -1,0 +1,218 @@
+[
+  {
+    "doc_seeds": [
+      1007,
+      2007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-cache_empty_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1007,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2007,
+      3007
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-cache_empty_hybrid-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2007,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3007,
+      4007
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-state_leak_hybrid-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4007,
+      5007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-continuous_pos_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5007,
+      6007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-causal_4d_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6007,
+      7007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-cache_reuse_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7007,
+      8007
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-00",
+    "lengths": [
+      3,
+      7
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8007,
+      9007
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-00",
+    "lengths": [
+      3,
+      7
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9000,
+      10000
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-separate-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9000,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9530,
+      10530
+    ],
+    "expected_fault": false,
+    "family": "mamba2",
+    "id": "ctl-separate-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9530,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12000,
+      13000
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-blockmask-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12000,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12568,
+      13568
+    ],
+    "expected_fault": false,
+    "family": "phi3",
+    "id": "ctl-blockmask-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12568,
+    "use_cache": false,
+    "vocab_size": 64
+  }
+]

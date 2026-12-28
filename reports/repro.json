@@ -1,0 +1,84 @@
+{
+  "criterion": "S1",
+  "description": "reproduce >=3 of 4 cited leaks, each with a clean control",
+  "issues": [
+    "transformers-50419",
+    "rlinf-2045",
+    "ms-swift-9618",
+    "transformers-48256"
+  ],
+  "repro": [
+    {
+      "control_delta": 5.960464477539063e-08,
+      "control_leak": false,
+      "control_method": "packed_use_cache_false",
+      "details": {
+        "mechanism": "empty_kv_cache_disables_packed_mask_detection"
+      },
+      "family": "llama",
+      "id": "repro-50419",
+      "issue": "transformers-50419",
+      "leak": true,
+      "leak_delta": 0.19624829292297363,
+      "release": "5.27.1",
+      "threshold": 1e-05
+    },
+    {
+      "control_delta": 0.0,
+      "control_leak": false,
+      "control_method": "separate_forward_per_document",
+      "details": {
+        "mechanism": "packed_boundaries_not_isolated_by_recurrent_state"
+      },
+      "family": "qwen3_5_text",
+      "id": "repro-rlinf-2045",
+      "issue": "rlinf-2045",
+      "leak": true,
+      "leak_delta": 0.005249887704849243,
+      "release": "5.27.1",
+      "threshold": 1e-05
+    },
+    {
+      "control_delta": 0.0,
+      "control_leak": false,
+      "control_method": "separate_forward_per_document",
+      "details": {
+        "mechanism": "packed_boundaries_not_isolated_by_recurrent_state"
+      },
+      "family": "qwen3_next",
+      "id": "repro-9618",
+      "issue": "ms-swift-9618",
+      "leak": true,
+      "leak_delta": 0.008505500853061676,
+      "release": "5.27.1",
+      "threshold": 1e-05
+    },
+    {
+      "control_delta": 7.450580596923828e-08,
+      "control_leak": false,
+      "control_method": "left_padding_cache",
+      "details": {
+        "mechanism": "right_padding_corrupts_recurrent_cache"
+      },
+      "family": "nemotron_h",
+      "id": "repro-48256",
+      "issue": "transformers-48256",
+      "leak": true,
+      "leak_delta": 0.07097846269607544,
+      "release": "5.27.1",
+      "threshold": 1e-05
+    }
+  ],
+  "reproduced": 4,
+  "reproduced_issues": [
+    "ms-swift-9618",
+    "rlinf-2045",
+    "transformers-48256",
+    "transformers-50419"
+  ],
+  "threshold": {
+    "control_rule": "control_leak must be false",
+    "leak_delta_threshold": 1e-05,
+    "required_reproduced": 3
+  }
+}

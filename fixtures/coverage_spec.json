@@ -1,0 +1,44 @@
+{
+  "families": [
+    "llama",
+    "qwen2",
+    "qwen3",
+    "mistral",
+    "gpt_neox",
+    "gpt2",
+    "gemma",
+    "gemma2",
+    "phi3",
+    "mamba",
+    "mamba2",
+    "falcon_h1",
+    "lfm2",
+    "nemotron_h",
+    "qwen3_next",
+    "qwen3_5_text"
+  ],
+  "lengths": [
+    8,
+    6
+  ],
+  "mode": "packed_no_boundary",
+  "model_seed": 0,
+  "releases": [
+    "5.3.0",
+    "5.15.1",
+    "5.27.1"
+  ],
+  "seed": 20261228,
+  "unknown_probe": {
+    "family": "qwen3_5_text",
+    "lengths": [
+      10,
+      6
+    ],
+    "mode": "cuda_only_boundary",
+    "seed": 20261229,
+    "use_cache": false
+  },
+  "use_cache": false,
+  "vocab_size": 64
+}

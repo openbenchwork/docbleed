@@ -1,0 +1,2162 @@
+[
+  {
+    "doc_seeds": [
+      1007,
+      2007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-cache_empty_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1007,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1044,
+      2044
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-cache_empty_attention-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1044,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1081,
+      2081
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-cache_empty_attention-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1081,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1118,
+      2118
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-cache_empty_attention-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1118,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1155,
+      2155
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-cache_empty_attention-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1155,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1192,
+      2192
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-cache_empty_attention-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1192,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1229,
+      2229
+    ],
+    "expected_fault": true,
+    "family": "gemma",
+    "id": "mut-cache_empty_attention-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1229,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1266,
+      2266
+    ],
+    "expected_fault": true,
+    "family": "gemma2",
+    "id": "mut-cache_empty_attention-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1266,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1303,
+      2303
+    ],
+    "expected_fault": true,
+    "family": "phi3",
+    "id": "mut-cache_empty_attention-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1303,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1340,
+      2340
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-cache_empty_attention-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1340,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1377,
+      2377
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-cache_empty_attention-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1377,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1414,
+      2414
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-cache_empty_attention-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1414,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1451,
+      2451
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-cache_empty_attention-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1451,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1488,
+      2488
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-cache_empty_attention-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1488,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      1525,
+      2525
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-cache_empty_attention-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 1525,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2007,
+      3007
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-cache_empty_hybrid-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2007,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2044,
+      3044
+    ],
+    "expected_fault": true,
+    "family": "mamba2",
+    "id": "mut-cache_empty_hybrid-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2044,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2081,
+      3081
+    ],
+    "expected_fault": true,
+    "family": "falcon_h1",
+    "id": "mut-cache_empty_hybrid-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2081,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2118,
+      3118
+    ],
+    "expected_fault": true,
+    "family": "lfm2",
+    "id": "mut-cache_empty_hybrid-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2118,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2155,
+      3155
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-cache_empty_hybrid-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2155,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2192,
+      3192
+    ],
+    "expected_fault": true,
+    "family": "qwen3_next",
+    "id": "mut-cache_empty_hybrid-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2192,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2229,
+      3229
+    ],
+    "expected_fault": true,
+    "family": "qwen3_5_text",
+    "id": "mut-cache_empty_hybrid-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2229,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2266,
+      3266
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-cache_empty_hybrid-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2266,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2303,
+      3303
+    ],
+    "expected_fault": true,
+    "family": "mamba2",
+    "id": "mut-cache_empty_hybrid-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2303,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2340,
+      3340
+    ],
+    "expected_fault": true,
+    "family": "falcon_h1",
+    "id": "mut-cache_empty_hybrid-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2340,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2377,
+      3377
+    ],
+    "expected_fault": true,
+    "family": "lfm2",
+    "id": "mut-cache_empty_hybrid-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2377,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2414,
+      3414
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-cache_empty_hybrid-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2414,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2451,
+      3451
+    ],
+    "expected_fault": true,
+    "family": "qwen3_next",
+    "id": "mut-cache_empty_hybrid-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2451,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2488,
+      3488
+    ],
+    "expected_fault": true,
+    "family": "qwen3_5_text",
+    "id": "mut-cache_empty_hybrid-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2488,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      2525,
+      3525
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-cache_empty_hybrid-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 2525,
+    "use_cache": true,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3007,
+      4007
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-state_leak_hybrid-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3044,
+      4044
+    ],
+    "expected_fault": true,
+    "family": "mamba2",
+    "id": "mut-state_leak_hybrid-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3044,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3081,
+      4081
+    ],
+    "expected_fault": true,
+    "family": "falcon_h1",
+    "id": "mut-state_leak_hybrid-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3081,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3118,
+      4118
+    ],
+    "expected_fault": true,
+    "family": "lfm2",
+    "id": "mut-state_leak_hybrid-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3118,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3155,
+      4155
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-state_leak_hybrid-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3155,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3192,
+      4192
+    ],
+    "expected_fault": true,
+    "family": "qwen3_next",
+    "id": "mut-state_leak_hybrid-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3192,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3229,
+      4229
+    ],
+    "expected_fault": true,
+    "family": "qwen3_5_text",
+    "id": "mut-state_leak_hybrid-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3229,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3266,
+      4266
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-state_leak_hybrid-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3266,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3303,
+      4303
+    ],
+    "expected_fault": true,
+    "family": "mamba2",
+    "id": "mut-state_leak_hybrid-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3303,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3340,
+      4340
+    ],
+    "expected_fault": true,
+    "family": "falcon_h1",
+    "id": "mut-state_leak_hybrid-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3340,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3377,
+      4377
+    ],
+    "expected_fault": true,
+    "family": "lfm2",
+    "id": "mut-state_leak_hybrid-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3377,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3414,
+      4414
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-state_leak_hybrid-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3414,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3451,
+      4451
+    ],
+    "expected_fault": true,
+    "family": "qwen3_next",
+    "id": "mut-state_leak_hybrid-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3451,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3488,
+      4488
+    ],
+    "expected_fault": true,
+    "family": "qwen3_5_text",
+    "id": "mut-state_leak_hybrid-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3488,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      3525,
+      4525
+    ],
+    "expected_fault": true,
+    "family": "mamba",
+    "id": "mut-state_leak_hybrid-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_no_boundary",
+    "model_seed": 0,
+    "seed": 3525,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4007,
+      5007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-continuous_pos_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4044,
+      5044
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-continuous_pos_attention-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4044,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4081,
+      5081
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-continuous_pos_attention-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4081,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4118,
+      5118
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-continuous_pos_attention-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4118,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4155,
+      5155
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-continuous_pos_attention-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4155,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4192,
+      5192
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-continuous_pos_attention-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4192,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4229,
+      5229
+    ],
+    "expected_fault": true,
+    "family": "gemma",
+    "id": "mut-continuous_pos_attention-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4229,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4266,
+      5266
+    ],
+    "expected_fault": true,
+    "family": "gemma2",
+    "id": "mut-continuous_pos_attention-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4266,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4303,
+      5303
+    ],
+    "expected_fault": true,
+    "family": "phi3",
+    "id": "mut-continuous_pos_attention-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4303,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4340,
+      5340
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-continuous_pos_attention-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4340,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4377,
+      5377
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-continuous_pos_attention-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4377,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4414,
+      5414
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-continuous_pos_attention-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4414,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4451,
+      5451
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-continuous_pos_attention-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4451,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4488,
+      5488
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-continuous_pos_attention-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4488,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      4525,
+      5525
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-continuous_pos_attention-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_continuous",
+    "model_seed": 0,
+    "seed": 4525,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5007,
+      6007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-causal_4d_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5044,
+      6044
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-causal_4d_attention-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5044,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5081,
+      6081
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-causal_4d_attention-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5081,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5118,
+      6118
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-causal_4d_attention-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5118,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5155,
+      6155
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-causal_4d_attention-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5155,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5192,
+      6192
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-causal_4d_attention-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5192,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5229,
+      6229
+    ],
+    "expected_fault": true,
+    "family": "gemma",
+    "id": "mut-causal_4d_attention-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5229,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5266,
+      6266
+    ],
+    "expected_fault": true,
+    "family": "gemma2",
+    "id": "mut-causal_4d_attention-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5266,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5303,
+      6303
+    ],
+    "expected_fault": true,
+    "family": "phi3",
+    "id": "mut-causal_4d_attention-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5303,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5340,
+      6340
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-causal_4d_attention-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5340,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5377,
+      6377
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-causal_4d_attention-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5377,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5414,
+      6414
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-causal_4d_attention-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5414,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5451,
+      6451
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-causal_4d_attention-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5451,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5488,
+      6488
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-causal_4d_attention-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5488,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      5525,
+      6525
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-causal_4d_attention-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "packed_causal_4d",
+    "model_seed": 0,
+    "seed": 5525,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6007,
+      7007
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-cache_reuse_attention-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6044,
+      7044
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-cache_reuse_attention-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6044,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6081,
+      7081
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-cache_reuse_attention-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6081,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6118,
+      7118
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-cache_reuse_attention-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6118,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6155,
+      7155
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-cache_reuse_attention-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6155,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6192,
+      7192
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-cache_reuse_attention-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6192,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6229,
+      7229
+    ],
+    "expected_fault": true,
+    "family": "gemma",
+    "id": "mut-cache_reuse_attention-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6229,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6266,
+      7266
+    ],
+    "expected_fault": true,
+    "family": "gemma2",
+    "id": "mut-cache_reuse_attention-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6266,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6303,
+      7303
+    ],
+    "expected_fault": true,
+    "family": "phi3",
+    "id": "mut-cache_reuse_attention-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6303,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6340,
+      7340
+    ],
+    "expected_fault": true,
+    "family": "llama",
+    "id": "mut-cache_reuse_attention-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6340,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6377,
+      7377
+    ],
+    "expected_fault": true,
+    "family": "qwen2",
+    "id": "mut-cache_reuse_attention-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6377,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6414,
+      7414
+    ],
+    "expected_fault": true,
+    "family": "qwen3",
+    "id": "mut-cache_reuse_attention-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6414,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6451,
+      7451
+    ],
+    "expected_fault": true,
+    "family": "mistral",
+    "id": "mut-cache_reuse_attention-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6451,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6488,
+      7488
+    ],
+    "expected_fault": true,
+    "family": "gpt_neox",
+    "id": "mut-cache_reuse_attention-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6488,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      6525,
+      7525
+    ],
+    "expected_fault": true,
+    "family": "gpt2",
+    "id": "mut-cache_reuse_attention-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "cache_reuse",
+    "model_seed": 0,
+    "seed": 6525,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7007,
+      8007
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-00",
+    "lengths": [
+      3,
+      7
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7044,
+      8044
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-01",
+    "lengths": [
+      4,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7044,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7081,
+      8081
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-02",
+    "lengths": [
+      5,
+      11
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7081,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7118,
+      8118
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-03",
+    "lengths": [
+      6,
+      10
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7118,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7155,
+      8155
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-04",
+    "lengths": [
+      3,
+      8
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7155,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7192,
+      8192
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-05",
+    "lengths": [
+      4,
+      10
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7192,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7229,
+      8229
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-06",
+    "lengths": [
+      5,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7229,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7266,
+      8266
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-07",
+    "lengths": [
+      6,
+      11
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7266,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7303,
+      8303
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-08",
+    "lengths": [
+      3,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7303,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7340,
+      8340
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-09",
+    "lengths": [
+      4,
+      8
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7340,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7377,
+      8377
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-10",
+    "lengths": [
+      5,
+      10
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7377,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7414,
+      8414
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-11",
+    "lengths": [
+      6,
+      12
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7414,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7451,
+      8451
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-12",
+    "lengths": [
+      3,
+      7
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7451,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7488,
+      8488
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-13",
+    "lengths": [
+      4,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7488,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      7525,
+      8525
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron-14",
+    "lengths": [
+      5,
+      11
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 7525,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8007,
+      9007
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-00",
+    "lengths": [
+      3,
+      7
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8044,
+      9044
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-01",
+    "lengths": [
+      4,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8044,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8081,
+      9081
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-02",
+    "lengths": [
+      5,
+      11
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8081,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8118,
+      9118
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-03",
+    "lengths": [
+      6,
+      10
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8118,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8155,
+      9155
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-04",
+    "lengths": [
+      3,
+      8
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8155,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8192,
+      9192
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-05",
+    "lengths": [
+      4,
+      10
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8192,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8229,
+      9229
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-06",
+    "lengths": [
+      5,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8229,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8266,
+      9266
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-07",
+    "lengths": [
+      6,
+      11
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8266,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8303,
+      9303
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-08",
+    "lengths": [
+      3,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8303,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8340,
+      9340
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-09",
+    "lengths": [
+      4,
+      8
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8340,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8377,
+      9377
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-10",
+    "lengths": [
+      5,
+      10
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8377,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8414,
+      9414
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-11",
+    "lengths": [
+      6,
+      12
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8414,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8451,
+      9451
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-12",
+    "lengths": [
+      3,
+      7
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8451,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8488,
+      9488
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-13",
+    "lengths": [
+      4,
+      9
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8488,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      8525,
+      9525
+    ],
+    "expected_fault": true,
+    "family": "nemotron_h",
+    "id": "mut-right_pad_nemotron_alt-14",
+    "lengths": [
+      5,
+      11
+    ],
+    "mode": "right_pad_cache",
+    "model_seed": 0,
+    "seed": 8525,
+    "use_cache": false,
+    "vocab_size": 64
+  }
+]

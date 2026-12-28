@@ -1,0 +1,64 @@
+{
+  "all_within_limits": true,
+  "checks": [
+    {
+      "max_rss_bytes": 544940032,
+      "max_rss_kb": 532168,
+      "name": "run_repro.py",
+      "returncode": 0,
+      "wall_s": 2.16,
+      "within_memory": true,
+      "within_time": true
+    },
+    {
+      "max_rss_bytes": 671531008,
+      "max_rss_kb": 655792,
+      "name": "run_mutants.py",
+      "returncode": 0,
+      "wall_s": 3.56,
+      "within_memory": true,
+      "within_time": true
+    },
+    {
+      "max_rss_bytes": 669941760,
+      "max_rss_kb": 654240,
+      "name": "run_controls.py",
+      "returncode": 0,
+      "wall_s": 3.52,
+      "within_memory": true,
+      "within_time": true
+    },
+    {
+      "max_rss_bytes": 1018347520,
+      "max_rss_kb": 994480,
+      "name": "run_coverage.py",
+      "returncode": 0,
+      "wall_s": 8.65,
+      "within_memory": true,
+      "within_time": true
+    },
+    {
+      "max_rss_bytes": 28807168,
+      "max_rss_kb": 28132,
+      "name": "run_repairs.py",
+      "returncode": 0,
+      "wall_s": 25.29,
+      "within_memory": true,
+      "within_time": true
+    },
+    {
+      "max_rss_bytes": 340144128,
+      "max_rss_kb": 332172,
+      "name": "run_determinism.py",
+      "returncode": 0,
+      "wall_s": 5.88,
+      "within_memory": true,
+      "within_time": true
+    }
+  ],
+  "criterion": "S6-perf",
+  "limits": {
+    "max_rss_bytes": 4294967296,
+    "wall_s": 120.0
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "coverage": {
+    "cells": 51,
+    "cuda_only_all_unknown": true,
+    "cuda_only_total": 3,
+    "cuda_only_unknown_count": 3,
+    "definite_cells": 48,
+    "definite_rate": 0.9411764705882353,
+    "families": 16,
+    "families_run_names": [
+      "falcon_h1",
+      "gemma",
+      "gemma2",
+      "gpt2",
+      "gpt_neox",
+      "lfm2",
+      "llama",
+      "mamba",
+      "mamba2",
+      "mistral",
+      "nemotron_h",
+      "phi3",
+      "qwen2",
+      "qwen3",
+      "qwen3_5_text",
+      "qwen3_next"
+    ],
+    "families_run_random_init": 16,
+    "family_names": [
+      "falcon_h1",
+      "gemma",
+      "gemma2",
+      "gpt2",
+      "gpt_neox",
+      "lfm2",
+      "llama",
+      "mamba",
+      "mamba2",
+      "mistral",
+      "nemotron_h",
+      "phi3",
+      "qwen2",
+      "qwen3",
+      "qwen3_5_text",
+      "qwen3_next"
+    ],
+    "release_names": [
+      "5.15.1",
+      "5.27.1",
+      "5.3.0"
+    ],
+    "releases": 3,
+    "unknown_cells": 3
+  },
+  "criterion": "S4",
+  "description": "cover >=12 families on >=3 releases with >=80% definite verdicts",
+  "matrix": [
+    {
+      "error": null,
+      "family": "llama",
+      "id": "cov-5.3.0-llama",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "qwen2",
+      "id": "cov-5.3.0-qwen2",
+      "leak_delta": 5.960464477539063e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "qwen3",
+      "id": "cov-5.3.0-qwen3",
+      "leak_delta": 1.6391277313232422e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mistral",
+      "id": "cov-5.3.0-mistral",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gpt_neox",
+      "id": "cov-5.3.0-gpt_neox",
+      "leak_delta": 7.450580596923828e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gpt2",
+      "id": "cov-5.3.0-gpt2",
+      "leak_delta": 1.043081283569336e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gemma",
+      "id": "cov-5.3.0-gemma",
+      "leak_delta": 1.1920928955078125e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gemma2",
+      "id": "cov-5.3.0-gemma2",
+      "leak_delta": 8.940696716308594e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "phi3",
+      "id": "cov-5.3.0-phi3",
+      "leak_delta": 5.960464477539063e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mamba",
+      "id": "cov-5.3.0-mamba",
+      "leak_delta": 0.5660565495491028,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "mamba2",
+      "id": "cov-5.3.0-mamba2",
+      "leak_delta": 1.2775037288665771,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "falcon_h1",
+      "id": "cov-5.3.0-falcon_h1",
+      "leak_delta": 0.0010863542556762695,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "lfm2",
+      "id": "cov-5.3.0-lfm2",
+      "leak_delta": 6.146728992462158e-05,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "nemotron_h",
+      "id": "cov-5.3.0-nemotron_h",
+      "leak_delta": 0.24331620335578918,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "qwen3_next",
+      "id": "cov-5.3.0-qwen3_next",
+      "leak_delta": 0.006772298831492662,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "qwen3_5_text",
+      "id": "cov-5.3.0-qwen3_5_text",
+      "leak_delta": 0.005489712115377188,
+      "mode": "packed_no_boundary",
+      "release": "5.3.0",
+      "verdict": "LEAK"
+    },
+    {
+      "error": "CUDA-only boundary kernels unavailable (causal_conv1d/flash-linear-attention not installed)",
+      "family": "qwen3_5_text",
+      "id": "cov-5.3.0-cuda-only",
+      "leak_delta": null,
+      "mode": "cuda_only_boundary",
+      "release": "5.3.0",
+      "verdict": "UNKNOWN"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "cov-5.15.1-llama",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "qwen2",
+      "id": "cov-5.15.1-qwen2",
+      "leak_delta": 5.960464477539063e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "qwen3",
+      "id": "cov-5.15.1-qwen3",
+      "leak_delta": 1.6391277313232422e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mistral",
+      "id": "cov-5.15.1-mistral",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gpt_neox",
+      "id": "cov-5.15.1-gpt_neox",
+      "leak_delta": 7.450580596923828e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gpt2",
+      "id": "cov-5.15.1-gpt2",
+      "leak_delta": 6.705522537231445e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gemma",
+      "id": "cov-5.15.1-gemma",
+      "leak_delta": 1.1920928955078125e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gemma2",
+      "id": "cov-5.15.1-gemma2",
+      "leak_delta": 8.940696716308594e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "phi3",
+      "id": "cov-5.15.1-phi3",
+      "leak_delta": 5.960464477539063e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mamba",
+      "id": "cov-5.15.1-mamba",
+      "leak_delta": 0.42044952511787415,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "mamba2",
+      "id": "cov-5.15.1-mamba2",
+      "leak_delta": 2.2275359630584717,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "falcon_h1",
+      "id": "cov-5.15.1-falcon_h1",
+      "leak_delta": 0.0010863542556762695,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "lfm2",
+      "id": "cov-5.15.1-lfm2",
+      "leak_delta": 6.146728992462158e-05,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "nemotron_h",
+      "id": "cov-5.15.1-nemotron_h",
+      "leak_delta": 0.24331620335578918,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "qwen3_next",
+      "id": "cov-5.15.1-qwen3_next",
+      "leak_delta": 0.006772298831492662,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "qwen3_5_text",
+      "id": "cov-5.15.1-qwen3_5_text",
+      "leak_delta": 0.005489712115377188,
+      "mode": "packed_no_boundary",
+      "release": "5.15.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": "CUDA-only boundary kernels unavailable (causal_conv1d/flash-linear-attention not installed)",
+      "family": "qwen3_5_text",
+      "id": "cov-5.15.1-cuda-only",
+      "leak_delta": null,
+      "mode": "cuda_only_boundary",
+      "release": "5.15.1",
+      "verdict": "UNKNOWN"
+    },
+    {
+      "error": null,
+      "family": "llama",
+      "id": "cov-5.27.1-llama",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "qwen2",
+      "id": "cov-5.27.1-qwen2",
+      "leak_delta": 5.960464477539063e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "qwen3",
+      "id": "cov-5.27.1-qwen3",
+      "leak_delta": 1.6391277313232422e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mistral",
+      "id": "cov-5.27.1-mistral",
+      "leak_delta": 4.470348358154297e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gpt_neox",
+      "id": "cov-5.27.1-gpt_neox",
+      "leak_delta": 7.450580596923828e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gpt2",
+      "id": "cov-5.27.1-gpt2",
+      "leak_delta": 6.705522537231445e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gemma",
+      "id": "cov-5.27.1-gemma",
+      "leak_delta": 1.1920928955078125e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "gemma2",
+      "id": "cov-5.27.1-gemma2",
+      "leak_delta": 1.341104507446289e-07,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "phi3",
+      "id": "cov-5.27.1-phi3",
+      "leak_delta": 5.960464477539063e-08,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "SAFE"
+    },
+    {
+      "error": null,
+      "family": "mamba",
+      "id": "cov-5.27.1-mamba",
+      "leak_delta": 0.42044952511787415,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "mamba2",
+      "id": "cov-5.27.1-mamba2",
+      "leak_delta": 2.2275359630584717,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "falcon_h1",
+      "id": "cov-5.27.1-falcon_h1",
+      "leak_delta": 0.0010863542556762695,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "lfm2",
+      "id": "cov-5.27.1-lfm2",
+      "leak_delta": 6.146728992462158e-05,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "nemotron_h",
+      "id": "cov-5.27.1-nemotron_h",
+      "leak_delta": 0.24331620335578918,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "qwen3_next",
+      "id": "cov-5.27.1-qwen3_next",
+      "leak_delta": 0.0067725335247814655,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": null,
+      "family": "qwen3_5_text",
+      "id": "cov-5.27.1-qwen3_5_text",
+      "leak_delta": 0.005489708390086889,
+      "mode": "packed_no_boundary",
+      "release": "5.27.1",
+      "verdict": "LEAK"
+    },
+    {
+      "error": "CUDA-only boundary kernels unavailable (causal_conv1d/flash-linear-attention not installed)",
+      "family": "qwen3_5_text",
+      "id": "cov-5.27.1-cuda-only",
+      "leak_delta": null,
+      "mode": "cuda_only_boundary",
+      "release": "5.27.1",
+      "verdict": "UNKNOWN"
+    }
+  ],
+  "threshold": {
+    "min_definite_rate": 0.8,
+    "min_families": 12,
+    "min_releases": 3
+  }
+}

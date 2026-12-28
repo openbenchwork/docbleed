@@ -1,0 +1,1082 @@
+[
+  {
+    "doc_seeds": [
+      9000,
+      10000
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-separate-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9000,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9053,
+      10053
+    ],
+    "expected_fault": false,
+    "family": "qwen2",
+    "id": "ctl-separate-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9053,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9106,
+      10106
+    ],
+    "expected_fault": false,
+    "family": "qwen3",
+    "id": "ctl-separate-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9106,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9159,
+      10159
+    ],
+    "expected_fault": false,
+    "family": "mistral",
+    "id": "ctl-separate-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9159,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9212,
+      10212
+    ],
+    "expected_fault": false,
+    "family": "gpt_neox",
+    "id": "ctl-separate-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9212,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9265,
+      10265
+    ],
+    "expected_fault": false,
+    "family": "gpt2",
+    "id": "ctl-separate-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9265,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9318,
+      10318
+    ],
+    "expected_fault": false,
+    "family": "gemma",
+    "id": "ctl-separate-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9318,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9371,
+      10371
+    ],
+    "expected_fault": false,
+    "family": "gemma2",
+    "id": "ctl-separate-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9371,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9424,
+      10424
+    ],
+    "expected_fault": false,
+    "family": "phi3",
+    "id": "ctl-separate-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9424,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9477,
+      10477
+    ],
+    "expected_fault": false,
+    "family": "mamba",
+    "id": "ctl-separate-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9477,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9530,
+      10530
+    ],
+    "expected_fault": false,
+    "family": "mamba2",
+    "id": "ctl-separate-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9530,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9583,
+      10583
+    ],
+    "expected_fault": false,
+    "family": "falcon_h1",
+    "id": "ctl-separate-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9583,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9636,
+      10636
+    ],
+    "expected_fault": false,
+    "family": "lfm2",
+    "id": "ctl-separate-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9636,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9689,
+      10689
+    ],
+    "expected_fault": false,
+    "family": "nemotron_h",
+    "id": "ctl-separate-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9689,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9742,
+      10742
+    ],
+    "expected_fault": false,
+    "family": "qwen3_next",
+    "id": "ctl-separate-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9742,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9795,
+      10795
+    ],
+    "expected_fault": false,
+    "family": "qwen3_5_text",
+    "id": "ctl-separate-15",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9795,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9848,
+      10848
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-separate-16",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9848,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9901,
+      10901
+    ],
+    "expected_fault": false,
+    "family": "qwen2",
+    "id": "ctl-separate-17",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9901,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      9954,
+      10954
+    ],
+    "expected_fault": false,
+    "family": "qwen3",
+    "id": "ctl-separate-18",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 9954,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10007,
+      11007
+    ],
+    "expected_fault": false,
+    "family": "mistral",
+    "id": "ctl-separate-19",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10007,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10060,
+      11060
+    ],
+    "expected_fault": false,
+    "family": "gpt_neox",
+    "id": "ctl-separate-20",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10060,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10113,
+      11113
+    ],
+    "expected_fault": false,
+    "family": "gpt2",
+    "id": "ctl-separate-21",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10113,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10166,
+      11166
+    ],
+    "expected_fault": false,
+    "family": "gemma",
+    "id": "ctl-separate-22",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10166,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10219,
+      11219
+    ],
+    "expected_fault": false,
+    "family": "gemma2",
+    "id": "ctl-separate-23",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10219,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10272,
+      11272
+    ],
+    "expected_fault": false,
+    "family": "phi3",
+    "id": "ctl-separate-24",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10272,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10325,
+      11325
+    ],
+    "expected_fault": false,
+    "family": "mamba",
+    "id": "ctl-separate-25",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10325,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10378,
+      11378
+    ],
+    "expected_fault": false,
+    "family": "mamba2",
+    "id": "ctl-separate-26",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10378,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10431,
+      11431
+    ],
+    "expected_fault": false,
+    "family": "falcon_h1",
+    "id": "ctl-separate-27",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10431,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10484,
+      11484
+    ],
+    "expected_fault": false,
+    "family": "lfm2",
+    "id": "ctl-separate-28",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10484,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10537,
+      11537
+    ],
+    "expected_fault": false,
+    "family": "nemotron_h",
+    "id": "ctl-separate-29",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10537,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10590,
+      11590
+    ],
+    "expected_fault": false,
+    "family": "qwen3_next",
+    "id": "ctl-separate-30",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10590,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      10643,
+      11643
+    ],
+    "expected_fault": false,
+    "family": "qwen3_5_text",
+    "id": "ctl-separate-31",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "separate_forward",
+    "model_seed": 0,
+    "seed": 10643,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12000,
+      13000
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-blockmask-00",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12000,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12071,
+      13071
+    ],
+    "expected_fault": false,
+    "family": "qwen2",
+    "id": "ctl-blockmask-01",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12071,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12142,
+      13142
+    ],
+    "expected_fault": false,
+    "family": "qwen3",
+    "id": "ctl-blockmask-02",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12142,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12213,
+      13213
+    ],
+    "expected_fault": false,
+    "family": "mistral",
+    "id": "ctl-blockmask-03",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12213,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12284,
+      13284
+    ],
+    "expected_fault": false,
+    "family": "gpt_neox",
+    "id": "ctl-blockmask-04",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12284,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12355,
+      13355
+    ],
+    "expected_fault": false,
+    "family": "gpt2",
+    "id": "ctl-blockmask-05",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12355,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12426,
+      13426
+    ],
+    "expected_fault": false,
+    "family": "gemma",
+    "id": "ctl-blockmask-06",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12426,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12497,
+      13497
+    ],
+    "expected_fault": false,
+    "family": "gemma2",
+    "id": "ctl-blockmask-07",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12497,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12568,
+      13568
+    ],
+    "expected_fault": false,
+    "family": "phi3",
+    "id": "ctl-blockmask-08",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12568,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12639,
+      13639
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-blockmask-09",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12639,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12710,
+      13710
+    ],
+    "expected_fault": false,
+    "family": "qwen2",
+    "id": "ctl-blockmask-10",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12710,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12781,
+      13781
+    ],
+    "expected_fault": false,
+    "family": "qwen3",
+    "id": "ctl-blockmask-11",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12781,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12852,
+      13852
+    ],
+    "expected_fault": false,
+    "family": "mistral",
+    "id": "ctl-blockmask-12",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12852,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12923,
+      13923
+    ],
+    "expected_fault": false,
+    "family": "gpt_neox",
+    "id": "ctl-blockmask-13",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12923,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      12994,
+      13994
+    ],
+    "expected_fault": false,
+    "family": "gpt2",
+    "id": "ctl-blockmask-14",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 12994,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13065,
+      14065
+    ],
+    "expected_fault": false,
+    "family": "gemma",
+    "id": "ctl-blockmask-15",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13065,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13136,
+      14136
+    ],
+    "expected_fault": false,
+    "family": "gemma2",
+    "id": "ctl-blockmask-16",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13136,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13207,
+      14207
+    ],
+    "expected_fault": false,
+    "family": "phi3",
+    "id": "ctl-blockmask-17",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13207,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13278,
+      14278
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-blockmask-18",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13278,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13349,
+      14349
+    ],
+    "expected_fault": false,
+    "family": "qwen2",
+    "id": "ctl-blockmask-19",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13349,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13420,
+      14420
+    ],
+    "expected_fault": false,
+    "family": "qwen3",
+    "id": "ctl-blockmask-20",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13420,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13491,
+      14491
+    ],
+    "expected_fault": false,
+    "family": "mistral",
+    "id": "ctl-blockmask-21",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13491,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13562,
+      14562
+    ],
+    "expected_fault": false,
+    "family": "gpt_neox",
+    "id": "ctl-blockmask-22",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13562,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13633,
+      14633
+    ],
+    "expected_fault": false,
+    "family": "gpt2",
+    "id": "ctl-blockmask-23",
+    "lengths": [
+      9,
+      4
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13633,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13704,
+      14704
+    ],
+    "expected_fault": false,
+    "family": "gemma",
+    "id": "ctl-blockmask-24",
+    "lengths": [
+      6,
+      8
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13704,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13775,
+      14775
+    ],
+    "expected_fault": false,
+    "family": "gemma2",
+    "id": "ctl-blockmask-25",
+    "lengths": [
+      8,
+      6
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13775,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13846,
+      14846
+    ],
+    "expected_fault": false,
+    "family": "phi3",
+    "id": "ctl-blockmask-26",
+    "lengths": [
+      10,
+      5
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13846,
+    "use_cache": false,
+    "vocab_size": 64
+  },
+  {
+    "doc_seeds": [
+      13917,
+      14917
+    ],
+    "expected_fault": false,
+    "family": "llama",
+    "id": "ctl-blockmask-27",
+    "lengths": [
+      7,
+      7
+    ],
+    "mode": "block_mask",
+    "model_seed": 0,
+    "seed": 13917,
+    "use_cache": false,
+    "vocab_size": 64
+  }
+]

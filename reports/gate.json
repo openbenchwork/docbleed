@@ -1,0 +1,353 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "reproduce >=3 of 4 cited leaks (Transformers #50419, RLinf #2045, ms-swift #9618, Transformers #48256), each with clean control",
+      "id": "S1",
+      "observed": {
+        "issues_present": [
+          "ms-swift-9618",
+          "rlinf-2045",
+          "transformers-48256",
+          "transformers-50419"
+        ],
+        "missing_issues": [],
+        "reproduced": 4,
+        "reproduced_issues": [
+          "ms-swift-9618",
+          "rlinf-2045",
+          "transformers-48256",
+          "transformers-50419"
+        ],
+        "rows": [
+          {
+            "control_delta": 5.960464477539063e-08,
+            "control_leak": false,
+            "error": null,
+            "id": "repro-50419",
+            "issue": "transformers-50419",
+            "leak": true,
+            "leak_delta": 0.19624829292297363
+          },
+          {
+            "control_delta": 0.0,
+            "control_leak": false,
+            "error": null,
+            "id": "repro-rlinf-2045",
+            "issue": "rlinf-2045",
+            "leak": true,
+            "leak_delta": 0.005249887704849243
+          },
+          {
+            "control_delta": 0.0,
+            "control_leak": false,
+            "error": null,
+            "id": "repro-9618",
+            "issue": "ms-swift-9618",
+            "leak": true,
+            "leak_delta": 0.008505500853061676
+          },
+          {
+            "control_delta": 7.450580596923828e-08,
+            "control_leak": false,
+            "error": null,
+            "id": "repro-48256",
+            "issue": "transformers-48256",
+            "leak": true,
+            "leak_delta": 0.07097846269607544
+          }
+        ],
+        "valid_rows": 4
+      },
+      "passed": true,
+      "threshold": "reproduced >= 3 of 4, leak=true and control_leak=false"
+    },
+    {
+      "description": "detect >=98% of 100+ deterministically seeded boundary faults",
+      "id": "S2",
+      "observed": {
+        "detected": 120,
+        "detection_rate": 1.0,
+        "expected_faults": 120,
+        "reported_detected": 120,
+        "reported_detection_rate": 1.0,
+        "reported_total": 120,
+        "total": 120,
+        "verdicts": {
+          "LEAK": 120
+        }
+      },
+      "passed": true,
+      "threshold": "mutants.total>=100 and detected/total>=0.98"
+    },
+    {
+      "description": "<=2% false positives on 60+ isolated controls",
+      "id": "S3",
+      "observed": {
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "reported_false_positive_rate": 0.0,
+        "reported_false_positives": 0,
+        "reported_total": 60,
+        "total": 60,
+        "verdicts": {
+          "SAFE": 60
+        }
+      },
+      "passed": true,
+      "threshold": "controls.total>=60 and false_positive_rate<=0.02"
+    },
+    {
+      "description": "cover 12+ model families on 3+ Transformers releases with >=80% definite verdicts",
+      "id": "S4",
+      "observed": {
+        "cells": 51,
+        "cuda_only_all_unknown": true,
+        "cuda_only_total": 3,
+        "cuda_only_unknown": 3,
+        "definite_cells": 48,
+        "definite_rate": 0.9411764705882353,
+        "families": 16,
+        "families_run_random_init": 16,
+        "family_names": [
+          "falcon_h1",
+          "gemma",
+          "gemma2",
+          "gpt2",
+          "gpt_neox",
+          "lfm2",
+          "llama",
+          "mamba",
+          "mamba2",
+          "mistral",
+          "nemotron_h",
+          "phi3",
+          "qwen2",
+          "qwen3",
+          "qwen3_5_text",
+          "qwen3_next"
+        ],
+        "release_names": [
+          "5.15.1",
+          "5.27.1",
+          "5.3.0"
+        ],
+        "releases": 3,
+        "reported": {
+          "cells": 51,
+          "cuda_only_all_unknown": true,
+          "cuda_only_total": 3,
+          "cuda_only_unknown_count": 3,
+          "definite_cells": 48,
+          "definite_rate": 0.9411764705882353,
+          "families": 16,
+          "families_run_names": [
+            "falcon_h1",
+            "gemma",
+            "gemma2",
+            "gpt2",
+            "gpt_neox",
+            "lfm2",
+            "llama",
+            "mamba",
+            "mamba2",
+            "mistral",
+            "nemotron_h",
+            "phi3",
+            "qwen2",
+            "qwen3",
+            "qwen3_5_text",
+            "qwen3_next"
+          ],
+          "families_run_random_init": 16,
+          "family_names": [
+            "falcon_h1",
+            "gemma",
+            "gemma2",
+            "gpt2",
+            "gpt_neox",
+            "lfm2",
+            "llama",
+            "mamba",
+            "mamba2",
+            "mistral",
+            "nemotron_h",
+            "phi3",
+            "qwen2",
+            "qwen3",
+            "qwen3_5_text",
+            "qwen3_next"
+          ],
+          "release_names": [
+            "5.15.1",
+            "5.27.1",
+            "5.3.0"
+          ],
+          "releases": 3,
+          "unknown_cells": 3
+        }
+      },
+      "passed": true,
+      "threshold": "families>=12, releases>=3, definite_rate>=0.80"
+    },
+    {
+      "description": "suggested fix brings packed loss within 1e-5 relative of unpacked for 3+ leaking families in a fresh container",
+      "id": "S5",
+      "observed": {
+        "details": [
+          {
+            "family": "qwen3_5_text",
+            "fresh_container": true,
+            "id": "repair-qwen3_5_text",
+            "naive_rel_error": 0.003012391206055159,
+            "network_disabled": true,
+            "passed": true,
+            "rel_error": 0.0,
+            "returncode": 0
+          },
+          {
+            "family": "falcon_h1",
+            "fresh_container": true,
+            "id": "repair-falcon_h1",
+            "naive_rel_error": 0.0013240869598949274,
+            "network_disabled": true,
+            "passed": true,
+            "rel_error": 0.0,
+            "returncode": 0
+          },
+          {
+            "family": "nemotron_h",
+            "fresh_container": true,
+            "id": "repair-nemotron_h",
+            "naive_rel_error": 0.008875819326972225,
+            "network_disabled": true,
+            "passed": true,
+            "rel_error": 0.0,
+            "returncode": 0
+          }
+        ],
+        "families_passed": [
+          "falcon_h1",
+          "nemotron_h",
+          "qwen3_5_text"
+        ],
+        "max_rel_error": 0.0,
+        "passed_repairs": 3,
+        "repairs_total": 3
+      },
+      "passed": true,
+      "threshold": "passed_repairs>=3, each fresh_container and rel_error<=1e-5"
+    },
+    {
+      "description": "each check <=120 s and <=4 GB; fixtures <=5 MB; two runs identical verdict hashes",
+      "id": "S6",
+      "observed": {
+        "determinism": {
+          "cases": 12,
+          "fixture_limit_bytes": 5242880,
+          "fixtures_bytes": 60832,
+          "fixtures_reported_bytes": 60832,
+          "identical": true,
+          "verdict_sha256_run1": "6dfb46be847ebec15492329d8fef84bfa9fc391ef2664aeb52595cc752007449",
+          "verdict_sha256_run2": "6dfb46be847ebec15492329d8fef84bfa9fc391ef2664aeb52595cc752007449",
+          "within_limit": true
+        },
+        "perf_all_within_limits": true,
+        "perf_checks": [
+          {
+            "max_rss_bytes": 544940032,
+            "name": "run_repro.py",
+            "present": true,
+            "returncode": 0,
+            "wall_s": 2.16,
+            "within_limit": true
+          },
+          {
+            "max_rss_bytes": 671531008,
+            "name": "run_mutants.py",
+            "present": true,
+            "returncode": 0,
+            "wall_s": 3.56,
+            "within_limit": true
+          },
+          {
+            "max_rss_bytes": 669941760,
+            "name": "run_controls.py",
+            "present": true,
+            "returncode": 0,
+            "wall_s": 3.52,
+            "within_limit": true
+          },
+          {
+            "max_rss_bytes": 1018347520,
+            "name": "run_coverage.py",
+            "present": true,
+            "returncode": 0,
+            "wall_s": 8.65,
+            "within_limit": true
+          },
+          {
+            "max_rss_bytes": 28807168,
+            "name": "run_repairs.py",
+            "present": true,
+            "returncode": 0,
+            "wall_s": 25.29,
+            "within_limit": true
+          },
+          {
+            "max_rss_bytes": 340144128,
+            "name": "run_determinism.py",
+            "present": true,
+            "returncode": 0,
+            "wall_s": 5.88,
+            "within_limit": true
+          }
+        ]
+      },
+      "passed": true,
+      "threshold": "perf checks wall_s<=120 and max_rss_bytes<=4 GiB; fixtures<=5 MiB; verdict_sha256_run1==run2"
+    }
+  ],
+  "evidence_sha256": {
+    "controls.json": "8b95437bdf8fed44fd43b9a54027c920b4e943c4bd604af5fdcc34a0d39b8195",
+    "coverage.json": "210fd91dca05bf415fd305b9629526891e17b928f409055216a3beb59a7162af",
+    "determinism.json": "0af8cbe789447fb28703bb1dd549185ad504336960a231ae292ad8a90f8f866e",
+    "mutants.json": "8de66a9a65eeca13b4dfe76116bc61091802a2ecbec4897aedfe4fd7de9f8fed",
+    "perf.json": "465b9c89699a52305fbeaf91e27aac9118374cb428621712615eba4298d657f7",
+    "repairs.json": "627938112c95b5a8f7aecd9f2ed256f6f8482c999bba281957a42b6307954b03",
+    "repro.json": "a28e5bf4a38df3019173ee01b18b942eda2b589fec12bb10a9e50e615d1baa22"
+  },
+  "gate_passed": true,
+  "gate_source": "GATE.md (pre-registered, copied from proposals/batch-10-selected.md)",
+  "kill_criteria": [
+    {
+      "description": "fewer than 2 cited leaks reproduce",
+      "id": "K1",
+      "observed": {
+        "reproduced": 4,
+        "threshold": 2
+      },
+      "triggered": false
+    },
+    {
+      "description": "false positives exceed 5%",
+      "id": "K2",
+      "observed": {
+        "false_positive_rate": 0.0,
+        "threshold": 0.05
+      },
+      "triggered": false
+    },
+    {
+      "description": "fewer than 8 families run with random init",
+      "id": "K3",
+      "observed": {
+        "families_run_random_init": 16,
+        "threshold": 8
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema": "docbleed.gate/v1"
+}
