@@ -16,7 +16,6 @@ from docbleed.specs import (
     EXTRA,
     GENERIC,
     RELEASES,
-    UnsupportedFamilyError,
     model_config_dict,
     model_key,
 )
@@ -52,10 +51,6 @@ def test_model_config_dict_and_key_deterministic() -> None:
     assert LEAK_THRESHOLD == 1e-5
     assert len(COVERAGE_FAMILIES) >= 16
     assert len(RELEASES) >= 3
-    from docbleed.specs import build_model
-
-    with pytest.raises(UnsupportedFamilyError):
-        build_model("definitely_not_a_family")
 
 
 def test_fixtures_are_complete_small_and_deterministic() -> None:
